@@ -1,0 +1,35 @@
+{
+  "budget": 5000.0,
+  "expenses": [
+    {
+      "amount": 120.0,
+      "category": "Food",
+      "description": "Canteen lunch",
+      "date": "2026-11-29"
+    },
+    {
+      "amount": 40.0,
+      "category": "Travel",
+      "description": "Metro to Pari Chowk",
+      "date": "2026-11-29"
+    },
+    {
+      "amount": 350.0,
+      "category": "Study Materials",
+      "description": "Notebooks and pens",
+      "date": "2026-11-29"
+    },
+    {
+      "amount": 199.0,
+      "category": "Subscriptions",
+      "description": "Music subscription",
+      "date": "2026-11-29"
+    },
+    {
+      "amount": 85.0,
+      "category": "Food",
+      "description": "Evening snacks",
+      "date": "2026-11-29"
+    }
+  ]
+}
