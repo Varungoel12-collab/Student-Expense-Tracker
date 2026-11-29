@@ -9,41 +9,40 @@ Student Expense Tracker is a Python-based command-line application designed to h
 
 The application provides seven menu options:
 
-1. Add Expense: Add a new expense by entering its amount, category, and description.
-2. View Expenses: Display all recorded expenses.
-3. Calculate Total: Calculate the total amount spent.
-4. Budget Check: Check remaining budget, identify overspending, and receive a warning when more than 90% of the budget is used.
-5. Expense Summary: View category-wise spending, percentage distribution, highest-spending category, and biggest individual expense.
-6. Change Budget: Update the monthly budget.
-7. Exit: Save the data and close the application.
+- Add Expense: Add a new expense by entering its amount, category, and description.
+- View Expenses: Display all recorded expenses in a numbered table.
+- Calculate Total: Calculate the total amount spent.
+- Budget Check: Check remaining budget, identify overspending, and receive a warning when 80% or more of the budget is used.
+- Expense Summary: View category-wise spending, percentage distribution, highest-spending category, and biggest individual expense.
+- Change Budget: Update the monthly budget.
+- Exit: Save the data and close the application.
 
 ## Expense Categories
 
-The application includes five expense categories:
-
-- Food
-- Travel
-- Study Materials
-- Subscriptions
-- Other
+1. Food
+2. Travel
+3. Study Materials
+4. Subscriptions
+5. Other
 
 ## Technologies Used
 
 - Python 3
-- Functions
+- Functions and classes (`Expense`, `ExpenseTracker`)
 - Conditional Statements
 - Loops
 - Lists and Dictionaries
 - JSON File Handling
-- Built-in Python Modules: `json` and `os`
+- Built-in Python Modules: `json`, `os`, `datetime`, and `unittest` (for tests)
 
 ## Project Structure
 
-```text
+```
 Student-Expense-Tracker/
 │
-├── expense_tracker.py
-├── expenses.json
+├── expense_tracker.py         # Main program
+├── test_expense_tracker.py    # Unit tests
+├── expenses.json              # Created automatically after first use
 └── README.md
 ```
 
@@ -67,26 +66,37 @@ If your computer uses Python 3 separately, run:
 python3 expense_tracker.py
 ```
 
-Step 5: Enter your monthly budget and select an option from the menu.
+**Step 5:** Enter your monthly budget and select an option from the menu.
+
+## How to Run the Tests
+
+```bash
+python3 test_expense_tracker.py
+```
+
+All 9 tests should pass.
 
 ## Data Storage
 
-The application uses a JSON file named `expenses.json` to store monthly budget information and expense records.
+The application uses a JSON file named `expenses.json` to store the monthly budget and expense records.
 
 - Previously saved data is loaded when the application starts.
 - New expenses are saved automatically.
 - Updated budgets are saved.
 - Data is saved again before exiting.
 
+Each expense stores its amount, category, description, and date.
+
 ## Input Validation
 
 The application includes input validation to handle:
 
 - Invalid numerical inputs.
+- Empty input.
 - Zero or negative expense amounts.
 - Invalid category selections.
 - Invalid menu choices.
-- Missing or unreadable saved data files.
+- Missing or damaged saved data files.
 
 ## Learning Outcomes
 
@@ -113,19 +123,19 @@ Future improvements may include:
 
 ## Team Members
 
-| Name | Student ID | GitHub Username |
-|---|---|---|
-| Varun Goel | S26CSEU1995 | Varungoel12-collab |
-| Nav Dixit | S26CSEU2031 | navdixit10 |
-| Ashish Kasana | S26CSEU2056 | ashishkasana9971 |
+| Name | Student ID | GitHub Username | Role |
+|------|------------|-----------------|------|
+| Nav Dixit | S26CSEU2031 | navdixit10 | Team Leader |
+| Varun Goel | S26CSEU1995 | Varungoel12-collab | Member |
+| Ashish Kasana | S26CSEU2056 | ashishkasana9971 | Member |
+
+Team name: Digital Minds
 
 ## Course Information
 
-- Course: Computational Thinking and Programming
+- **Course: Computational Thinking and Programming
 - Course Code: 2026CSAE100
 - Faculty: Dr. Hardeo Kumar Thakur
 - Lecture Group: G26
 
----
-
-**Developed as a team mini-project using Python.**
+Developed as a team mini-project using Python.
