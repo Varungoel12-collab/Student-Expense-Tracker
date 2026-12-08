@@ -1,4 +1,3 @@
-# Student-Expense-Tracker
 # Student Expense Tracker 💰
 
 ## About the Project
@@ -133,7 +132,7 @@ Team name: Digital Minds
 
 ## Course Information
 
-- **Course: Computational Thinking and Programming
+- Course: Computational Thinking and Programming
 - Course Code: 2026CSAE100
 - Faculty: Dr. Hardeo Kumar Thakur
 - Lecture Group: G26
